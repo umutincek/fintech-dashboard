@@ -1,0 +1,86 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "serverError": "Sunucu hatası! Lütfen daha sonra tekrar deneyin.",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "search": "Ara",
+    "apply": "Uygula",
+    "clear": "Temizle",
+    "actions": "İşlemler",
+    "confirmDelete": "Silmek istediğinize emin misiniz?",
+    "yes": "Evet",
+    "no": "Hayır",
+    "success": "Başarılı",
+    "welcome": "Hoş Geldiniz",
+    "customers": "Müşteriler",
+    "wallets": "Cüzdanlar",
+    "transactions": "İşlemler",
+    "newCustomer": "Yeni Müşteri Ekle",
+    "updateCustomer": "Müşteri Güncelle",
+    "updateLimits": "Limitleri Güncelle"
+  },
+  "errorBoundary": {
+    "title": "Bir şeyler ters gitti.",
+    "message": "Beklenmedik bir hata oluştu. Lütfen sayfayı yenileyin veya daha sonra tekrar deneyin.",
+    "button": "Sayfayı Yenile"
+  },
+  "auth": {
+    "loginTitle": "Giriş Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "loginButton": "Giriş Yap",
+    "logout": "Çıkış Yap",
+    "sessionExpired": "Oturum süreniz doldu. Lütfen tekrar giriş yapın.",
+    "loginSuccess": "Başarıyla giriş yapıldı.",
+    "loginError": "Giriş başarısız. Lütfen bilgilerinizi kontrol edin."
+  },
+  "validation": {
+    "required": "Bu alan zorunludur",
+    "emailInvalid": "Geçerli bir e-posta adresi giriniz",
+    "min": "En az {{min}} karakter olmalıdır"
+  },
+  "menu": {
+    "dashboard": "Panel",
+    "customers": "Müşteriler",
+    "customersDesc": "Müşteri listesi ve yönetimi",
+    "wallets": "Cüzdanlar",
+    "walletsDesc": "Cüzdan bakiyeleri ve limitleri",
+    "transactions": "İşlemler",
+    "transactionsDesc": "İşlem geçmişi ve detayları"
+  },
+  "customer": {
+     "name": "Ad Soyad",
+     "email": "E-Posta",
+     "phone": "Telefon",
+     "nationalId": "TC Kimlik No",
+     "dob": "Doğum Tarihi",
+     "kycStatus": "KYC Durumu",
+     "isActive": "Aktiflik",
+     "address": {
+        "title": "Adres Bilgileri",
+        "country": "Ülke",
+        "city": "Şehir",
+        "postalCode": "Posta Kodu",
+        "line1": "Adres Satırı"
+     }
+  },
+  "wallet": {
+    "walletNumber": "Cüzdan No",
+    "balance": "Bakiye",
+    "currency": "Para Birimi",
+    "dailyLimit": "Günlük Limit",
+    "monthlyLimit": "Aylık Limit"
+  },
+  "transaction": {
+    "type": "İşlem Tipi",
+    "direction": "Yön",
+    "amount": "Tutar",
+    "date": "Tarih",
+    "description": "Açıklama"
+  }
+}
